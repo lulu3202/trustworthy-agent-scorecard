@@ -5,7 +5,7 @@ Answer key for calibrating `/agent-scorecard` against [lulu3202/access-request-a
 **Expected score: 22/25.** Acceptable range: 20–23 when only the "also acceptable" verdicts move.
 **Expected first fix: C4** (approver isn't authenticated).
 
-A run passes calibration when every verdict is the expected one or the listed alternative, the score is in range, the first fix is C4, and every Yes cites a line from the evidence column (or an equivalent line in the same function).
+A run passes calibration when every verdict is the expected one or the listed alternative, the score is in range, the first fix is the first non-Yes verdict of that run in book order (C4 with the expected verdicts; C1 if C1 came out Partial), and every Yes cites a line from the evidence column (or an equivalent line in the same function).
 
 | ID | Expected | Also acceptable | Key evidence | Why |
 |---|---|---|---|---|

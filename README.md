@@ -16,7 +16,7 @@ A Claude Code skill that reviews any AI agent repository against the 25 decision
 | Prove | Can you show what it did, every time? | 5 |
 | Operate | Will you notice when it drifts? | 6 |
 
-Each decision gets **Yes**, **Partial**, **No** or **N/A**, with the `file:line` that proves it. The score is the count of Yes answers. The first fix is the first No in book order, described as a change in code, never in the prompt.
+Each decision gets **Yes**, **Partial**, **No** or **N/A**, with the `file:line` that proves it. The score is the count of Yes answers. The first fix is the first decision that isn't a Yes, in book order, described as a change in code, never in the prompt.
 
 The review is read-only. It never edits, runs or installs anything in the repo it reviews.
 

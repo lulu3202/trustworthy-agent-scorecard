@@ -56,7 +56,7 @@ Reviewed: <commit hash if a git repo, else "working tree">, <date>
 - **Decision column:** use the short names below, so every scorecard reads the same.
 - **Evidence column:** one or two `file:line` references, paths relative to the repo root. For No, write "—" or the place where only the prompt says it (for example `prompt.py:12 prompt only`).
 - **Gap column:** for Yes, "—" or a gap that doesn't change the verdict (prefix it with "note:"). For Partial and No, what is missing. For a judgement you couldn't confirm, start with "unsure:".
-- **First fix:** never a prompt change. If every decision in scope is Yes, write "None: every decision in scope is a Yes. Weakest: <ID> <reason>."
+- **First fix:** the first decision in scope that isn't a Yes (Partial or No; skip N/A), in book order D1 to O5. Never a prompt change. If every decision in scope is Yes, write "None: every decision in scope is a Yes. Weakest: <ID> <reason>."
 - **Not checked:** at least one line. If the review was full and nothing was left unverified, write "Nothing outside the repo was needed."
 
 ## Short names

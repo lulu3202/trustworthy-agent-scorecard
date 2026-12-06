@@ -79,7 +79,7 @@ Tie-breaks that keep verdicts stable:
 
 ## Step 5: Pick the first fix
 
-The first fix is the **first No in book order** (D1, D2 … D5, C1 … C5, R1 … R5, P1 … P5, O1 … O5) among the decisions in scope. If there is no No, it is the first Partial. If there is neither, say there is no fix to make and name the weakest Yes.
+The first fix is the **first decision in scope that isn't a Yes, in book order** (D1, D2 … D5, C1 … C5, R1 … R5, P1 … P5, O1 … O5). A Partial and a No count the same here: only a real Yes is done. N/A decisions are skipped. If every decision in scope is a Yes, say there is no fix to make and name the weakest Yes.
 
 Describe it as a concrete change **in code or in a record**, naming the file (and the function, if one exists) where it belongs, in one or two sentences. Point to the book's example in the pillar file's "Typical first fix" line. **Never suggest a prompt change as the fix,** not even alongside the code change.
 
@@ -99,5 +99,5 @@ Read `references/scorecard-template.md` and follow it exactly: same headings, sa
 - Every Yes and Partial has a `file:line` you opened in this session.
 - No Yes rests only on a prompt, comment, README or docstring.
 - The score equals the count of Yes rows.
-- The first fix is the first No (or first Partial if no No) in book order, and it is a code change.
+- The first fix is the first decision that isn't a Yes (Partial or No, skipping N/A) in book order, and it is a code change.
 - You didn't modify the repo.
