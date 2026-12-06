@@ -1,2 +1,14 @@
-HANDOFF.md
+# Private working notes: never publish
+HANDOFF*.md
+*.local.md
+notes/
+
+# Secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# OS and editor files
 .DS_Store
+.vscode/
+.idea/
